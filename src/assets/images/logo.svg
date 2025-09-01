@@ -1,0 +1,22 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LizZ">
+  <defs>
+    <linearGradient id="lz_grad_sky" x1="8" y1="40" x2="40" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#87CEEB"/>
+      <stop offset="100%" stop-color="#00BFFF"/>
+    </linearGradient>
+    <filter id="lz_shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="0.6"/>
+      <feOffset dx="0" dy="0.4"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- transparent background, just text -->
+  <text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle"
+        font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif"
+        font-size="18" font-weight="800"
+        fill="url(#lz_grad_sky)"
+        filter="url(#lz_shadow)" letter-spacing="-0.5">LizZ</text>
+</svg>
